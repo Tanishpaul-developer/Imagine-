@@ -1,0 +1,8 @@
+{
+  "name": "Imagine",
+  "description": "Turn your text into high-quality images, edit them with natural language, or transform them into anime-style videos using Veo.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
